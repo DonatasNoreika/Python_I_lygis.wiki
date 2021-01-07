@@ -36,7 +36,8 @@
 
 ## 11 pamoka
 [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
-Pakartojimas (jei reikia)
+
+Temų pakartojimas (jei reikia)
 
 ## 12 pamoka
 [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)

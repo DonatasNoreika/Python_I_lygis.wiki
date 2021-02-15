@@ -55,10 +55,10 @@ Temų pakartojimas (jei reikia)
 
 ## 16 pamoka
 
-* [BS](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
+* [Web Scraping](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
-* [Informacijos traukimas iš interneto (Web Scraping)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+* [Web Scraping 2](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 ## 17 pamoka
 * [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)

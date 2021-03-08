@@ -32,33 +32,31 @@
 ## 10 pamoka
 [TARPINIS TESTAS](https://github.com/DonatasNoreika/python1lygis/wiki/Tarpinis-testas)
 
-## 11 pamoka
 [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 
-Temų pakartojimas (jei reikia)
-
-## 12 pamoka
+## 11 pamoka
 [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
 
-## 13 pamoka
+
+## 12 pamoka
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
-## 14 pamoka
+## 13 pamoka
 [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
-## 15 pamoka
+## 14 pamoka
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija_atsakymai.ipynb)
 
-## 16 pamoka
-
+## 15 pamoka
 * [Web Scraping](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
 * [Web Scraping 2](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
-## 17 pamoka
+
+## 16 pamoka
 * [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-I-atsakymai)
@@ -66,8 +64,13 @@ Temų pakartojimas (jei reikia)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
-## 18 pamoka
+## 17 pamoka
 [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+
+## 18 pamoka
+* [Darbas su nuotraukomis](https://github.com/robotautas/kursas/wiki/Pillow)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
 
 ## 19 pamoka
 TESTAS

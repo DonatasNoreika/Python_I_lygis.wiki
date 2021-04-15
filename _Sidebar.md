@@ -16,7 +16,6 @@
 
 ## 6 pamoka
 * [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
-
 * [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
 
 ## 7 pamoka
@@ -30,22 +29,19 @@
 
 ## 10 pamoka
 * [TARPINIS TESTAS](https://github.com/DonatasNoreika/python1lygis/wiki/Tarpinis-testas)
-
-[Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
+* [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 
 ## 11 pamoka
-[Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
-
+* [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
 
 ## 12 pamoka
-[Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
+* [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
 ## 13 pamoka
-[WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+* [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
 ## 14 pamoka
-[Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
-
+* [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija_atsakymai.ipynb)
 
 ## 15 pamoka
@@ -75,10 +71,10 @@
 ## 19 pamoka
 TESTAS
 
-[Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
+* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 ## 20 pamoka
-DARBŲ PRISTATYMAS, PABAIGA
+* DARBŲ PRISTATYMAS, PABAIGA
 
 ## 
 [Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))

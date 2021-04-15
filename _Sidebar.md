@@ -65,12 +65,13 @@
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
 ## 17 pamoka
-[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
-
-## 18 pamoka
+* [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
 * [Darbas su nuotraukomis](https://github.com/robotautas/kursas/wiki/Pillow)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
+
+## 18 pamoka
+
 
 ## 19 pamoka
 TESTAS

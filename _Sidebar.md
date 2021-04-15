@@ -1,7 +1,6 @@
 ## 1 pamoka
-[Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
-
-[Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
+* [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
+* [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
 
 ## 2 pamoka
 [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)

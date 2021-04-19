@@ -66,6 +66,9 @@
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
 
 ## 18 pamoka
+* [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
 
 
 ## 19 pamoka
